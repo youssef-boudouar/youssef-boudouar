@@ -31,7 +31,9 @@ Every number below comes from a real test set, with its context. If I can't meas
   <a href="https://github.com/youssef-boudouar/KANDID"><img src="assets/card-kandid.svg" width="49%" alt="KANDID: A multi-tenant hiring platform where every company gets its own isolated pipeline."></a>
 </p>
 
-<p align="center"><sub>More projects, including WellSense and GridHorizon, on my <a href="https://youssef-boudouar.vercel.app">portfolio</a>.</sub></p>
+<p align="center">
+  <a href="https://youssef-boudouar.vercel.app"><img src="assets/btn-more.svg" height="46" alt="Check my portfolio"></a>
+</p>
 
 <br>
 
